@@ -12,6 +12,18 @@
 
 Sensor Lab shows and records every sensor your phone reports, from the accelerometer, gyroscope and magnetometer to light, pressure, sound and GPS, with live graphs, calibration, analysis and exports. No internet permission.
 
+### Measuring
+
+- **Every sensor:** Motion, position, environment, sound and GPS, as your phone reports them.
+- **Live graphs:** Pinch to zoom, choose axes, smooth display.
+- **Calibration:** Zero or calibrate individual axes.
+
+### Recording
+
+- **Screen-off capture:** Keeps recording with a visible stop control.
+- **Analysis:** Rates, gaps, statistics and channel comparisons.
+- **Exports:** CSV, JSON, worksheets, PDF reports and images.
+
 ## Download the Sensor Lab APK
 
 - **Official download:** [torusapps.com/sensorlab](https://torusapps.com/sensorlab/), with the app's screens, release notes and privacy X-ray.
